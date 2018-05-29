@@ -10,6 +10,6 @@
 
 5. Click on the "Patch Changes" button to write all of your changes to the 30 and 31 files.
 
-   ![](https://i.imgur.com/FkLjD1y.png)
+   ![](https://i.imgur.com/mxueTd6.png)
 
 6. Re-zip your ROM folder, and you're done!  You can load said ZIP file into FBA afterwards.
