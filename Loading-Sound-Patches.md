@@ -2,7 +2,7 @@
 
 2. Click on the "Load Sound Patch..." Button.
 
-   ![](https://i.imgur.com/FkLjD1y.png)
+   ![](https://i.imgur.com/RrfHGGC.png)
 
 3. Navigate to wherever you stored your sound patch.  Your sound patch should be a zip file containing a `patch.json`, in addition to several other MP3, WAV, and AIFF files.
 
